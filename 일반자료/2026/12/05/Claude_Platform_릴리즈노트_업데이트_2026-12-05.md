@@ -141,4 +141,4 @@
 - Inference hooks 설정(모드·롤아웃·타임아웃·MIP 레이블): https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration
 - 파일 프레임·요청 크기·민감도 레이블 스키마: https://platform.claude.com/docs/en/manage-claude/inference-hooks-endpoint
 - 규정 준수 Activity Feed: https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed
-- 직전 정리: `tech/ai/anthropic/Claude_Platform_릴리즈노트_업데이트_2026-12-04.md` (Terraform provider 베타)
+- 직전 정리: `일반자료/2026/12/04/Claude_Platform_릴리즈노트_업데이트_2026-12-04.md` (Terraform provider 베타)

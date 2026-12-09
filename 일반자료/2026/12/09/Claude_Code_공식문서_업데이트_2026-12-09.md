@@ -262,4 +262,4 @@
 - auto 모드 분류기: https://code.claude.com/docs/en/permission-modes.md#how-the-classifier-evaluates-actions
 - `/code-review`: https://code.claude.com/docs/en/code-review-local
 - 프론트매터·스킬: https://code.claude.com/docs/en/skills
-- 직전 정리: `tech/ai/agent/Claude-Code/Claude_Code_체인지로그_업데이트_2026-12-08.md` (2.1.339)
+- 직전 정리: `일반자료/2026/12/08/Claude_Code_체인지로그_업데이트_2026-12-08.md` (2.1.339)

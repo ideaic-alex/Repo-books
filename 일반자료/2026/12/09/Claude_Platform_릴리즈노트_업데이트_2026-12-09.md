@@ -137,4 +137,4 @@
 - Activity 객체 이해: https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed#understand-the-activity-object
 - workload authorization grants(beta): https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants
 - 액세스 신청: https://claude.com/form/workload-authorization-grants
-- 직전 정리: `tech/ai/anthropic/Claude_Platform_릴리즈노트_업데이트_2026-12-05.md` (12월 4일, File checks 베타)
+- 직전 정리: `일반자료/2026/12/05/Claude_Platform_릴리즈노트_업데이트_2026-12-05.md` (12월 4일, File checks 베타)

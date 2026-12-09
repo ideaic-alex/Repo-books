@@ -284,4 +284,4 @@
 - 체인지로그 문서: https://code.claude.com/docs/en/changelog.md
 - 원본 CHANGELOG.md: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
 - 이번 릴리스에서 원문이 인용한 이슈: `anthropics/claude-code` **#113656** (Added 안, 계정 전환 대화상자)
-- 직전 정리: `tech/ai/agent/Claude-Code/Claude_Code_체인지로그_업데이트_2026-12-05.md` (2.1.337)
+- 직전 정리: `일반자료/2026/12/05/Claude_Code_체인지로그_업데이트_2026-12-05.md` (2.1.337)
