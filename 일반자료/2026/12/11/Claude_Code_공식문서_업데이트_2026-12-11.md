@@ -2,7 +2,7 @@
 
 ### 앤트로픽 〈Claude Code changelog〉·〈Best practices〉·〈Docs 목차〉 변경 한국어 정리 (2026-12-11 기준)
 
-> **한 줄 요약:** 12월 9일 **2.1.341**과 12월 10일 **2.1.345**가 연달아 나와 **체인지로그에 195건(추가 22 · 변경 44 · 개선 21 · 버그 픽스 108)** 이 새로 들어왔고, 하루 만에 올라온 **2.1.345가 이번의 본체**입니다. 흐름은 넷입니다 — ① **안전·권한의 기본값을 조였습니다**: auto 모드가 **스킬·명령·에이전트 훅의 승인을 더 이상 신뢰하지 않고**, 샌드박스 Bash 명령도 **일반 명령처럼 검사**하며(`sandbox.autoAllowBashIfSandboxed`가 승인하지 않음), **관리 `sandbox` 설정의 잘못된 값이 무시되지 않고 명령 제한·시작 실패로 이어집니다(breaking)**. ② **self-hosted runner는 호환되지 않는 변경이 6건**이라 업데이트 전에 git 래퍼·`--base-dir`·`--hooks-dir`·프록시 CA를 손봐야 합니다. ③ **계정·로그인**이 정비되어 `/login`에 **Workforce Identity(Vertex)·Entra ID(Foundry)** 가 들어오고, `claude login/logout`은 `claude auth login/logout`을 안내만 합니다. ④ **관측성**이 좋아져 OpenTelemetry에 **`canonical_model`·요청별 비용·컨텍스트 창 크기**, 훅에 **`model`·`context_window_size`** 가 전달됩니다. 같은 기간 **모범 사례 문서 3곳**, **문서 목차(llms.txt) 13줄**도 바뀌었습니다.
+> **한 줄 요약:** 12월 9일 **2.1.341**과 12월 10일 **2.1.345**가 연달아 나와 **체인지로그에 195건(추가 22 · 변경 44 · 개선 21 · 버그 픽스 108)** 이 새로 들어왔고, 하루 만에 올라온 **2.1.345가 이번의 본체**입니다. 흐름은 넷입니다 — ① **안전·권한의 기본값을 조였습니다**: auto 모드가 **스킬·명령·에이전트 훅의 승인을 더 이상 신뢰하지 않고**, 샌드박스 Bash 명령도 **일반 명령처럼 검사**하며(`sandbox.autoAllowBashIfSandboxed`가 승인하지 않음), **관리 `sandbox` 설정의 잘못된 값이 무시되지 않고 명령 제한·시작 실패로 이어집니다(breaking)**. ② **self-hosted runner는 호환되지 않는 변경이 6건**이라 업데이트 전에 git 래퍼·`--base-dir`·`--hooks-dir`·프록시 CA를 손봐야 합니다. ③ **계정·로그인**이 정비되어 `/login`에 **Workforce Identity(Vertex)·Entra ID(Foundry)** 가 들어오고, `claude login/logout`은 `claude auth login/logout`을 안내만 합니다. ④ **관측성**이 좋아져 OpenTelemetry에 **`canonical_model`·요청별 비용·컨텍스트 창 크기**, 훅에 **`model`·`context_window_size`** 가 전달됩니다. 같은 기간 **모범 사례 문서 3곳**, **문서 목차(llms.txt) 12줄**도 바뀌었습니다.
 
 | 항목 | 내용 |
 |---|---|
